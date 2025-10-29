@@ -1,0 +1,21 @@
+# NexGen Logistics - Pain Index Dashboard
+# Python Package Requirements
+
+# Core Data Science Libraries
+pandas==2.3.3
+numpy==2.3.3
+
+# Web Framework
+streamlit==1.40.2
+
+# Visualization
+plotly==5.24.1
+
+# Machine Learning
+scikit-learn==1.5.2
+
+# Date/Time Utilities
+python-dateutil==2.9.0.post0
+
+# Optional: For better performance
+pyarrow==18.1.0
